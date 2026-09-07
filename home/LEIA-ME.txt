@@ -1,0 +1,24 @@
+FONTS NEXUS — PACOTE ESTÁTICO
+
+Este pacote está pronto para upload em hospedagens comuns.
+
+O arquivo principal é index.html e está na raiz desta pasta.
+
+Estrutura:
+index.html
+css/style.css
+js/script.js
+images/hero.jpg
+images/event.jpg
+images/strategy.jpg
+images/logo.png
+
+Como publicar:
+1. Extraia o ZIP.
+2. Abra a pasta fonts-nexus-static.
+3. Envie o conteúdo dessa pasta para a pasta pública da hospedagem, normalmente public_html, www ou htdocs.
+4. Mantenha o index.html diretamente na raiz pública, sem deixá-lo dentro de outra subpasta.
+
+A página também pode ser testada localmente clicando duas vezes em index.html.
+
+Antes da publicação, confirme os dados cadastrais, telefone e e-mail com o responsável pela empresa e inclua as políticas legais necessárias.
